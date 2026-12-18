@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ISHIKA ❤️ VISHAL | Wedding Invitation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+    background:
+    linear-gradient(135deg,#fff7f0,#fef3f7);
+    color:#333;
+}
+
+
+.ved{
+    align-items:center;
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#8b0000;
+    color:white;
+    padding:10px 20px;
+    border-radius:25px;
+    font-weight:600;
+    cursor:pointer;
+    z-index:2;
+
+}
+.inv{
+    align-items:center;
+    position:fixed;
+    bottom:65px;
+    right:20px;
+    background:#8b0000;
+    color:white;
+    padding:10px 20px;
+    border-radius:25px;
+    font-weight:600;
+    cursor:pointer;
+    z-index:2;
+
+}
+/* Floating Flowers */
+.flowers{
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    pointer-events:none;
+    overflow:hidden;
+    z-index:0;
+}
+
+.flower{
+    position:absolute;
+    font-size:24px;
+    animation:fall linear infinite;
+    opacity:0.6;
+}
+
+@keyframes fall{
+    from{
+        transform:translateY(-10vh) rotate(0deg);
+    }
+    to{
+        transform:translateY(110vh) rotate(360deg);
+    }
+}
+
+/* Main */
+
+.container{
+    position:relative;
+    z-index:1;
+    max-width:1000px;
+    margin:auto;
+    padding:20px;
+}
+
+.invitation{
+    background:#fff;
+    margin:30px auto;
+    border-radius:25px;
+    padding:50px 40px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+}
+
+.top-text{
+    color:#b8860b;
+    letter-spacing:3px;
+    font-size:14px;
+    text-transform:uppercase;
+}
+
+.couple-names{
+    font-family:'Playfair Display',serif;
+    color:#8b0000;
+    font-size:4rem;
+    margin:25px 0;
+}
+
+.and{
+    color:#d4af37;
+    font-size:2rem;
+    margin:10px 0;
+}
+
+.message{
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+}
+
+/* Wedding Card */
+
+.card{
+    background:#faf5ef;
+    padding:30px;
+    margin-top:30px;
+    border-radius:20px;
+}
+
+.card h3{
+    color:#8b0000;
+    margin-bottom:15px;
+}
+
+/* Countdown */
+
+.countdown-section{
+    margin:50px 0;
+}
+
+.countdown-section h2{
+    color:#8b0000;
+    margin-bottom:25px;
+}
+
+.countdown{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.time-box{
+    width:110px;
+    padding:15px;
+    border-radius:16px;
+    background:linear-gradient(135deg,#8b0000,#c2185b);
+    color:white;
+}
+
+.time-box span{
+    font-size:2rem;
+    font-weight:700;
+    display:block;
+}
+
+.time-box small{
+    text-transform:uppercase;
+    font-size:.8rem;
+}
+
+/* Events */
+
+.section-title{
+    font-family:'Playfair Display',serif;
+    font-size:2rem;
+    color:#8b0000;
+    margin-bottom:25px;
+}
+
+.events{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.event{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    border:1px solid #eee;
+    transition:.3s;
+}
+
+.event:hover{
+    transform:translateY(-5px);
+}
+
+.event h4{
+    color:#b8860b;
+    margin-bottom:10px;
+}
+
+/* RSVP */
+
+.rsvp{
+    margin-top:50px;
+    padding:30px;
+    background:#faf5ef;
+    border-radius:20px;
+}
+
+.rsvp h2{
+    color:#8b0000;
+    margin-bottom:15px;
+}
+
+/* Buttons */
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 24px;
+    background:#8b0000;
+    color:white;
+    text-decoration:none;
+    border-radius:40px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#a70000;
+}
+
+/* Quote */
+
+.quote{
+    margin-top:40px;
+    font-style:italic;
+    color:#777;
+    font-size:1.1rem;
+}
+
+.footer{
+    margin-top:25px;
+    color:#8b0000;
+    font-weight:600;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .invitation{
+        padding:35px 20px;
+    }
+
+    .couple-names{
+        font-size:2.5rem;
+    }
+
+    .time-box{
+        width:80px;
+    }
+
+    .time-box span{
+        font-size:1.5rem;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+    
+  <audio id="bgMusic" loop>
+    <source src="Tum Prem Ho Tum Preet Ho.mp3" type="audio/mpeg">
+</audio> 
+<script>
+    const bgMusic = document.getElementById("bgMusic");
+    bgMusic.volume = 0.2;
+    document.addEventListener("pointerdown", function startMusic() {
+        bgMusic.play().catch(() => {});
+        document.removeEventListener("pointerdown", startMusic);
+    }, { once: true });
+</script>
+  
+
+
+
+<!-- Flower Animation -->
+
+<div class="flowers">
+    <div class="flower" style="left:5%;animation-duration:12s;">🌸</div>
+    <div class="flower" style="left:15%;animation-duration:14s;">🌺</div>
+    <div class="flower" style="left:28%;animation-duration:11s;">🌸</div>
+    <div class="flower" style="left:40%;animation-duration:15s;">🌹</div>
+    <div class="flower" style="left:55%;animation-duration:13s;">🌸</div>
+    <div class="flower" style="left:68%;animation-duration:16s;">🌺</div>
+    <div class="flower" style="left:82%;animation-duration:12s;">🌹</div>
+    <div class="flower" style="left:95%;animation-duration:18s;">🌸</div>
+</div>
+
+<div class="container">
+
+<div class="invitation">
+
+<div class="top-text">
+Together With Their Families
+</div>
+
+<h1 class="couple-names">
+Ishika
+<div class="and">&</div>
+Vishal
+</h1>
+
+<p class="message">
+With immense joy and gratitude, we invite you to celebrate
+our wedding and witness the beginning of our new life
+together.
+</p>
+
+<div class="card">
+
+<h3>💍 Wedding Ceremony</h3>
+
+<p>
+📅 27 February 2027<br>
+🕕 6:00 PM Onwards<br>
+📍 Royal Garden Banquet Hall<br>
+Meerut, UP
+</p>
+
+<a
+class="btn"
+href="https://www.google.com/maps/place/Grand+Rishala+Resort/@29.0369372,77.6776967,17.67z/data=!4m6!3m5!1s0x390c6f60c7845613:0x46340780fc0befa9!8m2!3d29.0385995!4d77.6786277!16s%2Fg%2F11fzsy_xg4?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D"
+target="_blank">
+View Location
+</a>
+
+</div>
+
+<!-- Countdown -->
+
+<div class="countdown-section">
+
+<h2>💖 Countdown To Our Big Day 💖</h2>
+
+<div class="countdown">
+
+<div class="time-box">
+<span id="days">00</span>
+<small>Days</small>
+</div>
+
+<div class="time-box">
+<span id="hours">00</span>
+<small>Hours</small>
+</div>
+
+<div class="time-box">
+<span id="minutes">00</span>
+<small>Minutes</small>
+</div>
+
+<div class="time-box">
+<span id="seconds">00</span>
+<small>Seconds</small>
+</div>
+
+</div>
+
+</div>
+<h2 class="section-title">
+    Wedding Events
+</h2>
+
+<div class="events">
+    
+
+    <a href="mehendi-gallery.html" class="event" style="text-decoration: none; color: inherit; ">
+        <h4>🌿 Mehendi</h4>
+        <p>25 February 2027</p>
+        <p>4:00 PM</p>
+        
+    </a>
+
+    <a href="sangeet-gallery.html" class="event" style="text-decoration: none; color: inherit; ">
+        <h4>🎶 Sangeet</h4>
+        <p>26 February 2027</p>
+        <p>7:00 PM</p>
+       
+    </a>
+
+    <a href="wedding-gallery.html" class="event" style="text-decoration: none; color: inherit;">
+        <h4>💍 Wedding</h4>
+        <p>27 February 2027</p>
+        <p>6:00 PM</p>
+       
+    </a>
+
+    <a href="reception-gallery.html" class="event" style="text-decoration: none; color: inherit;">
+        <h4>✨ Reception</h4>
+        <p>28 February 2027</p>
+        <p>7:30 PM</p>
+        
+    </a>
+
+</div>
+
+
+
+</div>
+
+<div>
+    <audio id="vedansh" class="ved" controls>
+    <source src="vedanshvoice.m4a" type="audio/mp4">
+    </audio>  
+</div>
+<button onclick="document.getElementById('vedansh').play()" text-decoration="none" style="color:#8b0000;   " text-underline="none">
+<div class="inv">
+Special invitation from Vedansh
+</div>
+</button>
+
+<div class="rsvp">
+
+<h2>RSVP</h2>
+
+<p>
+We would be honored by your presence.
+</p>
+
+<br>
+
+<p>
+📞 +91 9485034895<br>
+✉️ GAJENDRACHAUHAN521@GMAIL.COM
+</p>
+
+</div>
+
+<div class="quote">
+"Two hearts, one soul, one beautiful forever."
+</div>
+
+<div class="footer">
+#ISHIKA weds VISHAL
+</div>
+
+</div>
+
+</div>
+
+
+<script>
+
+const weddingDate =
+new Date("February 27, 2027 18:00:00").getTime();
+
+const countdown = setInterval(() => {
+
+const now = new Date().getTime();
+const distance = weddingDate - now;
+
+if(distance < 0){
+
+clearInterval(countdown);
+
+document.querySelector('.countdown').innerHTML =
+"<h2>🎉 The Wedding Celebration Has Begun! 🎉</h2>";
+
+return;
+}
+
+const days = Math.floor(
+distance / (1000 * 60 * 60 * 24)
+);
+
+const hours = Math.floor(
+(distance % (1000 * 60 * 60 * 24))
+/
+(1000 * 60 * 60)
+);
+
+const minutes = Math.floor(
+(distance % (1000 * 60 * 60))
+/
+(1000 * 60)
+);
+
+const seconds = Math.floor(
+(distance % (1000 * 60))
+/
+1000
+);
+
+document.getElementById('days').innerHTML = days;
+document.getElementById('hours').innerHTML = hours;
+document.getElementById('minutes').innerHTML = minutes;
+document.getElementById('seconds').innerHTML = seconds;
+
+},1000);
+//ADD MUSIC
+
+
+</script>
+
+</body>
+</html>
